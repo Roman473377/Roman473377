@@ -1,16 +1,18 @@
-## Hi there 👋
+# Привіт, я Роман (MrRom4ik2011) 👋
 
-<!--
-**Roman473377/Roman473377** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент напрямку «Комп'ютерні науки» (Дніпро, Україна). Збираю та ремонтую залізо, адмініструю домашні Linux-сервери, пишу на Python, створюю веб-додатки та займаюся автоматизацією.
 
-Here are some ideas to get you started:
+### 🛠 Стек і технології
+- **Мови:** Python (3.13/3.14), SQL, HTML/CSS
+- **Веб і бекенд:** Flask, Django, systemd, ngrok
+- **Дані та ML:** Pandas, NumPy, Scikit-learn, Plotly
+- **Інфраструктура та ОС:** Debian Linux, Samba (SMB), Tailscale, Git/GitHub, Windows 11
+- **Залізо:** Збірка, діагностика та ремонт ПК, ретро-залізо, мережі (MikroTik, Cisco)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Проєкти
+- **Pizza App** — додаток для піцерії з оформленням замовлень та друком чеків *(репо додам)*
+- **PC-Master** — сайт зі збірки, ремонту та апгрейду ПК у Дніпрі (Flask, `systemd`, `ngrok`)
+- **[NeuraRV](https://github.com/vladyslava-martyniuk/NeuraRV)** — командний проєкт в активній розробці (брав участь у комітах та PR)
+
+### 📬 Зв'язок
+- Telegram / OLX / Email: за запитом
